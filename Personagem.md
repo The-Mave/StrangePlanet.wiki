@@ -1,6 +1,6 @@
-# Processo criativo do personagem
+# Desenvolvimento do personagem
 
-
+### Sendo o contexto do jogo futurista e tendo como ambiente o espaço, o design do personagem foi inspirado em roupas de astronautas 
 
 ## Estrutura do personagem
 ![](https://cdn.discordapp.com/attachments/895820119475888128/900166605894459412/unknown.png)
