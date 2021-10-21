@@ -5,14 +5,15 @@ O Planeta Terra é o terceiro dos oito planetas que fazem parte do Sistema Solar
 ![](https://media.discordapp.net/attachments/895820119475888128/900876126677774396/3de5e44f771043508b39b2ecc18c287cb51b9d7er4-626-313_00.png)
 
 Porem…
-Quando a nave de transporte que carregava os tripulantes para essa nova Terra começou a aprensentar problemas e infelizmente falhou ao pousar causando a morte de todos os demais tripulantes, exceto você.
+A nave de transporte que carregava os tripulantes para essa nova Terra começou a aprensentar problemas e infelizmente falhou ao pousar causando a morte de todos os demais tripulantes, exceto você.
 
 Seu objetivo é sobreviver a esse lugar desconhecido recolhendo recursos pelo planeta até conseguir contatar a nave mãe para efetuar o seu resgate. Para isso, o personagem terá que se adaptar pelas condições do planeta, enfrentar criaturas e conseguindo recursos que o ajudem a sobreviver.
 
 ## Strange Planet
 
-#### O jogo se passará em um planeta desconhecido, onde o nosso protagonista, acaba perdendo o controle de sua nave e cai nele. Assim que ele cai no planeta, o personagem sinaliza para uma equipe de busca ajuda e resgate, mas eles vão demorar alguns dias para chegar.
-#### O objetivo do jogo é sobreviver recolhendo recursos pelo planeta até a equipe chegar. Para isso, o personagem terá que se adaptar pelas condições do planeta, enfrentar criaturas e conseguir recursos que o ajudem a sobreviver.
+#### Não se sabe muito sobre esse novo planeta desconhecido, embora ele seja muito similar a terra existem algusm difenças, conseguimos notar a presença de uma espécie nativa mas infelizmente não foi possível contatar de nenhuma forma até o momento. A temperatura média desse planeta é 18C talvez seja importante se aquecer a noite, já que não sabemos como elas são.
+
+
 
 > Esboço de ideias e design do jogo
 
