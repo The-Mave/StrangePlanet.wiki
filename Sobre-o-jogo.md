@@ -5,4 +5,4 @@
 
 > Esboço de ideias e design do jogo
 
-![](https://cdn.discordapp.com/attachments/895820119475888128/900876495000592404/unknown.png)
+![](https://cdn.discordapp.com/attachments/895820119475888128/900878919601905674/unknown.png)
