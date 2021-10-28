@@ -11,3 +11,6 @@
 
 ## Estrutura final do personagem sem cor
 ![](https://cdn.discordapp.com/attachments/895820119475888128/900166784500527144/unknown.png)
+
+## Estrutura final do personagem com cor
+![](hhttps://cdn.discordapp.com/attachments/895820119475888128/903406831072837712/unknown.png)
