@@ -13,7 +13,7 @@
 > Foram definidos alguns elementos para compor o cenário do jogo, como recursos, seres extraterrestres, ruínas, entre outros.
 
 #### Árvore (recurso para a fome do personagem)
-![](https://cdn.discordapp.com/attachments/895820119475888128/903410931281829918/arvore.png)
+![](https://cdn.discordapp.com/attachments/895820119475888128/903419312969248778/arvore.png)
 > este recurso o personagem pode recolher as frutas para se alimentar
 
 #### Rocha 
