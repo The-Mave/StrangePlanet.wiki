@@ -23,3 +23,15 @@
 #### Criatura
 ![](https://cdn.discordapp.com/attachments/895820119475888128/903416410619932672/criatura1.png)
 > recurso
+
+</br>
+
+#### Textura chão 1
+![](https://cdn.discordapp.com/attachments/895820119475888128/903419883486863380/textura1.png)
+#### Textura chão 2
+![](https://cdn.discordapp.com/attachments/895820119475888128/903419894643691580/textura2.png)
+#### Textura chão 3
+![](https://cdn.discordapp.com/attachments/895820119475888128/903419897512603648/textura3.png)
+
+</br>
+
