@@ -19,3 +19,7 @@
 #### Rocha 
 ![](https://cdn.discordapp.com/attachments/895820119475888128/903412053463695462/rocha1.png)
 > recurso
+
+#### Criatura
+![](https://cdn.discordapp.com/attachments/895820119475888128/903416410619932672/criatura1.png)
+> recurso
