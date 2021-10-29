@@ -16,8 +16,11 @@
 ![](https://cdn.discordapp.com/attachments/895820119475888128/903419312969248778/arvore.png)
 > este recurso o personagem pode recolher as frutas para se alimentar
 
-#### Rocha 
+#### Rocha 1
 ![](https://cdn.discordapp.com/attachments/895820119475888128/903412053463695462/rocha1.png)
+> recurso
+#### Rocha 2
+![](https://cdn.discordapp.com/attachments/895820119475888128/903426245386174474/rocha2.png)
 > recurso
 
 #### Criatura
