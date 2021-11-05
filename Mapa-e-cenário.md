@@ -38,3 +38,6 @@
 
 </br>
 
+![](https://cdn.discordapp.com/attachments/895820119475888128/905955334567395418/foguete.png)
+![](https://cdn.discordapp.com/attachments/895820119475888128/905955559692455966/matinho.png)
+
